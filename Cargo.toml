@@ -1,0 +1,38 @@
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+default-members = ["crates/ronf"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1"
+blake3 = "1"
+clap = { version = "4", features = ["derive"] }
+console = "0.16"
+crossterm = "0.29"
+dialoguer = "0.12"
+fs2 = "0.4"
+ratatui = "0.30"
+ronf-core = { path = "crates/ronf-core" }
+ronf-testkit = { path = "crates/ronf-testkit" }
+serde = { version = "1", features = ["derive"] }
+shellexpand = "3"
+similar = "3"
+strum = { version = "0.28", features = ["derive"] }
+tempfile = "3"
+thiserror = "2"
+toml = "1"
+toml_edit = "0.25"
+unicode-width = "0.2"
+walkdir = "2"
+
+[profile.release]
+panic = "abort"
+lto = true
+opt-level = 3
+codegen-units = 1
+strip = true

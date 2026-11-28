@@ -1,0 +1,5 @@
+format = "$all"
+add_newline = true
+[character]
+success_symbol = "[❯](green)"
+error_symbol = "[❯](red)"

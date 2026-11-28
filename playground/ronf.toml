@@ -1,0 +1,50 @@
+[mod.fish]
+mode = "copy"
+
+[mod.fish.opt.main]
+entries = [
+  { source = "data/fish/config.fish", target = "target/fish/config.fish" },
+  { source = "data/fish/fish_variables", target = "target/fish/fish_variables" },
+  { source = "data/fish/functions/fish_prompt.fish", target = "target/fish/functions/fish_prompt.fish" },
+]
+
+[mod.fish.docs]
+packages = ["fish"]
+notes = ["exec fish to reload"]
+
+[mod.kitty]
+entries = [
+  { source = "data/kitty/kitty.conf", target = "target/kitty/kitty.conf" },
+]
+
+[mod.kitty.docs]
+notes = ["restart kitty to apply"]
+
+[mod.starship]
+entries = [{ source = "data/starship.toml", target = "target/starship.toml" }]
+
+[mod.starship.docs]
+notes = ["restart shell to apply"]
+
+[mod.nvim]
+entries = [{ source = "data/nvim/init.lua", target = "target/nvim/init.lua" }]
+
+[mod.tmux]
+entries = [{ source = "data/tmux/tmux.conf", target = "target/tmux/tmux.conf" }]
+
+[mod.kde]
+
+[mod.kde.opt.base]
+entries = [{ source = "data/kde/kdeglobals", target = "target/kdeglobals" }]
+
+[mod.kde.opt.konsole]
+entries = [{ source = "data/kde/konsolerc", target = "target/konsolerc" }]
+
+[mod.kde.opt.yakuake]
+entries = [{ source = "data/kde/yakuakerc", target = "target/yakuakerc" }]
+
+[profile.desktop]
+mods = ["kde", "kitty", "fish", "starship", "nvim", "tmux"]
+
+[profile.terminal]
+mods = ["kitty", "fish", "starship", "tmux"]
