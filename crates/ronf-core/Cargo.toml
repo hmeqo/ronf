@@ -1,0 +1,15 @@
+[package]
+name = "ronf-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+similar.workspace = true
+strum.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+ronf-testkit.workspace = true
